@@ -1,0 +1,2 @@
+#!/bin/bash
+{ find find-files-example -type f -name "*z"; find find-files-example -name "a*"; }
