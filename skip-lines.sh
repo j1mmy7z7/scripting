@@ -1,2 +1,2 @@
 #!/bin/bash
-ls -l | sed -n '1p;2~2p'
+ls -l | sed -n '1d;1p;2~2p'
