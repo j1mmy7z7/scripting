@@ -1,2 +1,3 @@
 #!/bin/bash
-printenv | grep "H" | awk -F "=" '{print $1}' 
+printenv PWD
+printenv | grep "H" | awk -F "=" '{print $1}'  
