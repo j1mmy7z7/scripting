@@ -1,3 +1,2 @@
 #!/bin/bash
-chmod +x /Users/$USER/myBins/01exec
-
+chmod +x /Users/jmuchiri/myBins/01exec
