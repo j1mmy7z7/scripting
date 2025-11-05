@@ -1,2 +1,2 @@
 #!/bin/bash
-chmod +x $HOME/myBins/01exec
+export PATH="$HOME/myBins:$PATH"
