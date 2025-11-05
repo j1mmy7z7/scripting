@@ -1,2 +1,2 @@
 #!/bin/bash
-find . -iregex '.*\.\(txt\)' | rev | cut -d "." -f 2 | cut -d "/" -f 1 | rev > filtered_files.txt
+find . -type f ! -iname "*.txt" | rev | cut -d "/" -f 1 | rev | cut -d "." -f 1 > filtered_files.txt 
