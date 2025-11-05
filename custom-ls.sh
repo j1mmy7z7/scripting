@@ -1,2 +1,2 @@
 #!/bin/bash
-echo 'alias custom-ls="ls -lasso"' >> ~/.bashrc 
+printf 'alias custom-ls="ls -lasso"' >> ~/.bashrc 
