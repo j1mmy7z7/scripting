@@ -1,2 +1,2 @@
 #!/bin/bash
-grep '\- J' song.txt >> results.txt
+grep '\- J' songs.txt >> results.txt
