@@ -5,7 +5,7 @@ exit 1
 elif (( $(echo "$2 == 0" | bc -l) )); then
 echo "Error: division by zero is not allowed"
 exit 1
-elif ! [[ "$1" =~ ^[0-9]*\.?[0-9]+$ && "$2" =~ ^[0-9]*\.?[0-9]+$ ]]; then
+elif ! [[ "$1" =~ ^[0-9]+$ && "$2" =~ ^[0-9]+$ ]]; then
 echo "Error: both arguments must be integers"
 exit 1
 fi
