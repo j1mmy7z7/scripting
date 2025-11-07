@@ -9,10 +9,11 @@ elif [[ $2 =~ $zero_regex ]]; then
     echo "Error: division by zero is not allowed"
 else
     result=$(echo "$1 / $2" | bc)
-    # Format output with line continuation if longer than 70 characters
+    # If result longer than 70 chars, insert "\ " at position 70 without newline
     if [[ ${#result} -gt 70 ]]; then
-        echo "$result" | fold -w 70 | sed '$!s/$/ \\/'
+        echo "${result:0:70}\\ ${result:70}"
     else
         echo "$result"
     fi
 fi
+
