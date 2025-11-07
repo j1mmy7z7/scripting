@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 
-number_regex=^[0-9]+$
+number_regex=^-?[0-9]+$
 if [[ "$#" -ne 2 ]]; then
   echo "Error: The script only works with two arguments!"
 elif ! [[ $1 =~ $number_regex ]] || ! [[ $2 =~ $number_regex ]]; then
