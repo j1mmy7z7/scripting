@@ -1,11 +1,8 @@
 #!/usr/bin/env bash
-echo "the number of arguments $#"
-echo "the first argument is $1"
-echo "the second argument is $2"
 if [[ "$#" -ne 2 ]]; then
     echo "Error: two numbers must be provided"
 elif ! [[ "$1" =~ ^[0-9]+$ && "$2" =~ ^[0-9]+$ ]]; then
-    echo "Error: both arguments must be integers"
+    echo "Error: both arguments must be integers , the args are $1 / $2"
 elif [[ $2 -eq 0 ]]; then
     echo "Error: division by zero is not allowed"
 else
