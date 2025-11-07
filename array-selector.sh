@@ -1,15 +1,20 @@
 #!/usr/bin/env bash
-
 array=("red" "blue" "green" "white" "black")
 
-number_regex='^[-+]?[0-9]*\.?[0-9]+$'
 if [[ "$#" -ne 1 ]]; then
   echo "Error"
-elif ! [[ $1 =~ $number_regex ]]; then
+  exit 1
+fi
+
+if ! [[ $1 =~ ^[0-9]+$ ]]; then
   echo "Error"
-elif [[ $1 -lt 0 || $1 -ge ${#array[@]} ]]; then
+  exit 1
+fi
+
+index=$(( $1 - 1 ))
+
+if [[ $index -lt 0 || $index -ge ${#array[@]} ]]; then
   echo "Error"
 else
-  echo "the number is $1"
-  echo ${array[$1]}
+  echo ${array[$index]}
 fi
