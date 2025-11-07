@@ -1,4 +1,7 @@
 #!/usr/bin/env bash
+echo "the number of arguments $#"
+echo "the first argument is $1"
+echo "the second argument is $2"
 if [[ "$#" -ne 2 ]]; then
     echo "Error: two numbers must be provided"
 elif ! [[ "$1" =~ ^[0-9]+$ && "$2" =~ ^[0-9]+$ ]]; then
