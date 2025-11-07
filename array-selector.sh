@@ -15,6 +15,7 @@ index=$(( $1 - 1 ))
 
 if [[ $index -lt 0 || $index -ge ${#array[@]} ]]; then
   echo "Error"
+  echo "the number passed is $1"
 else
   echo ${array[$index]}
 fi
