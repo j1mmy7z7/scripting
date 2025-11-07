@@ -8,5 +8,11 @@ elif ! [[ "$1" =~ $number_regex && "$2" =~ $number_regex ]]; then
 elif [[ $2 =~ $zero_regex ]]; then
     echo "Error: division by zero is not allowed"
 else
-    echo "$1 / $2" | bc
+    result=$(echo "$1 / $2" | bc)
+    # Format output with line continuation if longer than 70 characters
+    if [[ ${#result} -gt 70 ]]; then
+        echo "$result" | fold -w 70 | sed '$!s/$/\\ /'
+    else
+        echo "$result"
+    fi
 fi
