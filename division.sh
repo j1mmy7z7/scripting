@@ -1,9 +1,11 @@
 #!/usr/bin/env bash
+number_regex='^[-+]?[0-9]*\.?[0-9]+$'
+zero_regex='^[-+]?0*\.?0*$'
 if [[ "$#" -ne 2 ]]; then
     echo "Error: two numbers must be provided"
-elif ! [[ "$1" =~ ^[0-9]+$ && "$2" =~ ^[0-9]+$ ]]; then
-    echo "Error: both arguments must be integers , the args are $1 / $2"
-elif [[ $2 -eq 0 ]]; then
+elif ! [[ "$1" =~ $number_regex && "$2" =~ $number_regex ]]; then
+    echo "Error: both arguments must be integers"
+elif [[ $2 =~ $zero_regex ]]; then
     echo "Error: division by zero is not allowed"
 else
     echo "$1 / $2" | bc
