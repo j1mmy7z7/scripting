@@ -11,9 +11,9 @@ else
     result=$(echo "$1 / $2" | bc)
     # If result longer than 70 chars, insert "\ " at position 70 without newline
     if [[ ${#result} -gt 70 ]]; then
-        echo "${result:0:70} ${result:70}"
+        printf "${result:0:70} ${result:70}"
     else
-        echo "$result"
+        printf "$result"
     fi
 fi
 
