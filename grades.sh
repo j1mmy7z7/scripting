@@ -4,7 +4,7 @@ number_regex='^[+-]?[0-9]+([.][0-9]+)?$'
 # int_regex='^[0-9]+$'
 
 if [[ $# -ne 1 ]]; then
-  >&2 echo "Error: expect 1 argumet only!"
+  >&2 echo "Error: expect 1 argument only!"
   exit 1
 fi
 
