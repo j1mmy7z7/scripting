@@ -15,7 +15,7 @@ for ((i=1; i <= count; i++)); do
   read -p "Student Grade #$i: " grade
 
   if [[ ! $grade =~ $number_regex || $grade -gt 100 || $grade -lt 0 ]]; then
-    >&2 echo "Error: the grade $grade is not a valid input. Only numerical grades between 0 and 100 are accepted."
+    >&2 echo "Error: the grade '$grade' is not a valid input. Only numerical grades between 0 and 100 are accepted."
     exit 1
   fi
 
