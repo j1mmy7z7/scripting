@@ -5,11 +5,11 @@ def merge_two(first_dict: dict):
     second_dict = {}
     while True:
         print("Add a new entry:")
-        print("Key: ")
-        key: str = input()
+        print("Key: ", end="")
+        key = input()
         if key == "exit":
             break
-        print("value: ")
+        print("value: ", end="")
         value: int = int(input())
         second_dict[key] = value
 
