@@ -28,8 +28,9 @@ def credentials_search():
     credential: dict = {}
     result: dict = iterate_dict(data, credential)    
 
-    with open("credentials.json", "w") as res:
-        res.write(json.dumps(result))
+    if result:
+        with open("credentials.json", "w") as res:
+            res.write(json.dumps(result))
 
 if __name__ == "__main__":
     credentials_search()
