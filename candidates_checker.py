@@ -21,5 +21,6 @@ def capture_input(rep: int):
 if __name__ == "__main__":
     if len(sys.argv) != 2:
         print("Error: wrong number of arguments")
+        sys.exit(1)
     else:
         capture_input(int(sys.argv[1]))
