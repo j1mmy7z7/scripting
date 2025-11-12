@@ -5,7 +5,8 @@ import datetime as dt
 def to_do(input: list[tuple[dt.date, str]]):
     with open("output.txt", "w") as file:
         for data in input:
-            file.write(f"{data[0].strftime("%A %d %B %Y")}: {data[1]}\n")
+            text = f"{data[0].strftime("%A %d %B %Y")}: {data[1]}\n"
+            file.write(text)
 
 
 if __name__ == "__main__":
