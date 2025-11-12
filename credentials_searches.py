@@ -22,7 +22,7 @@ def credentials_search():
 
     try:
         with open("logs.json", 'r') as file:
-            data= json.loads("logs.json")
+            data= json.load(file)
     except:
         return
     credential: dict = {}
