@@ -1,3 +1,3 @@
 #!/usr/bin/env  bash
 
-ls -l 
+ls -l | sed -n '1p;1~2p'
